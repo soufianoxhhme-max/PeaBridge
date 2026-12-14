@@ -26,3 +26,9 @@ PeaBridge aims to make working inside Photopea smoother by letting users describ
 ## Security and Privacy Note
 
 API keys, tokens, and private server configurations are kept out of the repository and managed securely on the server side rather than exposed in public files.
+## Community and Learning Notice
+
+This project is shared for the community and learners to explore, study, and draw inspiration from how the extension connects natural language prompts to Photopea.
+
+- **Intended for learning & community benefit:** Feel free to read the structure, understand the workflow, and learn from the approach.
+- **Repository integrity:** Direct changes to the main repository are managed solely by the author, and suggested improvements should go through review rather than altering the core project directly.
